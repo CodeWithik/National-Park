@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>National Parks</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/icon/icon-10.png" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Quicksand:wght@600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+    <style>
+        .container.overlay {
+            z-index: 1;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: black;
+        }
+
+        .content {
+            padding: 60px;
+            padding-top: 30px;
+            padding-bottom: 60px;
+            margin: auto;
+            text-align: justify;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+<!-- Topbar Start -->
+<div class="container-fluid bg-light p-0 wow fadeIn" data-wow-delay="0.1s">
+    <div class="row gx-0 d-none d-lg-flex">
+      <div class="col-lg-7 px-5 text-start">
+        <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+          <small class="fa fa-map-marker-alt text-primary me-2"></small>
+          <small>Natioanl Parks</small>
+        </div>
+        <div class="h-100 d-inline-flex align-items-center py-3">
+          <small class="far fa-clock text-primary me-2"></small>
+          <small>Mon - Sat / 09:00 AM - 11:00 PM</small>
+        </div>
+      </div>
+      <div class="col-lg-5 px-5 text-end">
+        <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+          <small class="fa fa-phone-alt text-primary me-2"></small>
+          <small>+92 384 7478784</small>
+        </div>
+        <div class="h-100 d-inline-flex align-items-center">
+          <a class="btn btn-sm-square bg-white text-primary me-1" href="https://www.facebook.com"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a class="btn btn-sm-square bg-white text-primary me-1" href="https://www.x.com"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a class="btn btn-sm-square bg-white text-primary me-1" href="https://www.linkedin.com"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a class="btn btn-sm-square bg-white text-primary me-0" href="https://www.instagram.com"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-lg-0 px-4 px-lg-5 wow fadeIn"
+        data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand p-0">
+            <img class="img-fluid me-3" src="img/icon/icon-10.png" alt="Icon" />
+            <h1 class="m-0 text-primary">NATIONAL PARKS</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse py-4 py-lg-0" id="navbarCollapse">
+            <div class="navbar-nav ms-auto">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="service.html" class="nav-item nav-link">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu rounded-0 rounded-bottom m-0">
+                        <a href="parks.html" class="dropdown-item">Our National Parks</a>
+                        <a href="membership.html" class="dropdown-item">Membership</a>
+                        <a href="visiting.html" class="dropdown-item">Visiting Hours</a>
+                        <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                        <a href="404.html" class="dropdown-item">404 Page</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+            <a href="booknow.html" class="btn btn-primary">Buy Ticket<i class="fa fa-arrow-right ms-3"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+    <!-- Animal Cards Section Start -->
+    <div class="container-xxl py-5">
+        <div class="container abc">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s"
+                style="max-width: 100%; background-image: url('img/centralpark.png'); background-size: cover; background-position: center center; padding: 50px 0; position: relative;">
+
+                <!-- Overlay -->
+                <div
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.5);">
+                </div>
+
+                <!-- Content -->
+                <div style="position: relative; z-index: 1; padding: 20px;">
+                    <h1 class="text-dark abc"></h1>
+                    <p class="mb-4" style="color: white;"><strong>Central Karakoram National Park (CKNP) is one of Pakistan's largest protected areas. Located in Gilgit-Baltistan, it boasts breathtaking mountain landscapes and glaciers. The park is home to iconic species like the snow leopard, ibex, and Marco Polo sheep. With its diverse geology and wildlife, CKNP is a haven for trekkers, climbers, and nature enthusiasts. This stunning park showcases the natural beauty of the Karakoram range.</strong>
+
+                </div>
+
+            </div>
+
+            <div class="row g-4">
+                <!-- Animal Card 1 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="card">
+                        <img src="img/ck1.png" class="card-img-top" alt="Lion">
+                        <div class="card-body">
+                            <h5 class="card-title">SNOW LEOPARD</h5>
+                            <p class="card-text">The Snow Leopard is the most famous and rare animal found in Central Karakoram National Park. It lives in very high mountains and cold areas where snow covers the land for most of the year. Its thick fur and long tail help it survive in extreme cold weather. Snow leopards are very shy and mostly active at night, so they are rarely seen by humans. They play an important role in maintaining the balance of the mountain ecosystem.</p>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Animal Card 2 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/ck2.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5 class="card-title">HIMALIYAN IBEX</h5>
+                            <p class="card-text">The Himalayan Ibex is a wild goat species commonly found in Central Karakoram National Park. It has strong legs and sharp hooves that help it climb steep rocky mountains easily. Ibex usually live in herds and feed on grass, shrubs, and mountain plants. It is an important prey animal for snow leopards and wolves. This animal is well adapted to life in harsh mountain conditions.Conservation effort are in place to protect their populations in regions like the Himalayas and Karakoram.</p>
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/ck3.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5 class="card-title">BLUE SHEEP</h5>
+                            <p class="card-text">Blue Sheep are medium-sized wild sheep found in the high-altitude areas of Central Karakoram National Park. Their body color blends well with rocky surroundings, which helps protect them from predators. They mostly live in groups and graze on mountain grass and herbs. Blue sheep are very agile and can escape predators by running on steep slopes. They are also a major food source for snow leopards.Blue sheep are not true sheep or goats — they sit between the two taxonomically.Their camouflage is so effective they can seem to “disappear” on cliffs.
+                            </p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/ck4.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5 class="card-title">TIBETAN WOLF</h5>
+                            <p class="card-text">The Tibetan Wolf is another important animal found in Central Karakoram National Park. It is well adapted to cold climates and high elevations. These wolves usually hunt in pairs or small groups and feed on wild goats, sheep, and smaller animals. Tibetan wolves are intelligent and strong hunters. They help control the population of herbivores in the park.</p>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/ck5.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5 class="card-title">RED FOX</h5>
+                            <p class="card-text">The Red Fox is a small but very clever animal living in Central Karakoram National Park. It can survive in different environments, from valleys to high mountains. Red foxes feed on small animals, birds, insects, and sometimes fruits. They are mostly active during early morning or night. Their adaptability makes them one of the most successful animals in the region.</p>
+
+
+                        </div>
+                    </div>
+                </div>
+                <!-- Animal Card 3 -->
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="card">
+                        <img src="img/ck6.png" class="card-img-top" alt="Giraffe">
+                        <div class="card-body">
+                            <h5 class="card-title">GOLDEN EAGLE</h5>
+                            <p class="card-text">The Golden Eagle is a powerful bird of prey found flying over the mountains of Central Karakoram National Park. It has excellent eyesight and can spot its prey from a great distance. Golden eagles hunt small mammals and birds and build their nests on high cliffs. They are symbols of strength and freedom in mountain regions. This bird plays a key role in the park’s ecosystem.</p>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+        <!-- Animal Cards Section End -->
+ <!-- Information Download Button  -->
+ <a href="Documentation/Report on Karakoram National Park.docx" class="btn btn-primary wow fadeInUp" data-wow-delay="0.3s" style="height: fit-content ; text-align: center; display: flex;justify-content: center; width: 15%;margin-left:40% ; border-radius: 20px;">Download Information</a>
+<!-- Google Location Start -->
+<div class="container-fluid py-5 wow fadeInUp" data-wow-delay="0.3s" id="google-map-location">
+    <div class="container">
+        <h3 class="text-center text-primary mb-4wow fadeInUp" data-wow-delay="0.3s">Find Us Here</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3257.4516429378546!2d75.63413987652199!3d35.269895572722696!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e463763d6a27d5%3A0x3664f574f73e8637!2sCentral%20Karakoram%20National%20Park!5e0!3m2!1sen!2s!4v1739720626828!5m2!1sen!2s" width="800" height="600" style="border:0;" allowfullscreen="" loading="eager" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+  <!-- Google Location End -->
+   <!-- Footer Start -->
+   <div
+   class="container-fluid footer bg-dark text-light footer mt-5 pt-5 wow fadeIn"
+   data-wow-delay="0.1s"
+ >
+   <div class="container py-5">
+     <div class="row g-5">
+       <div class="col-lg-3 col-md-6">
+         <h5 class="text-light mb-4">Address</h5>
+         <p class="mb-2">
+           <i class="fa fa-map-marker-alt me-3"></i>National Parks
+         </p>
+         <p class="mb-2">
+           <i class="fa fa-phone-alt me-3"></i>+92 384 7478784
+         </p>
+         <p class="mb-2">
+           <i class="fa fa-envelope me-3"></i>National_Parks@gmail.com
+         </p>
+         <div class="d-flex pt-2">
+           <a class="btn btn-outline-light btn-social" href="https://x.com/?lang=en"
+             ><i class="fab fa-twitter"></i
+           ></a>
+           <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/"
+             ><i class="fab fa-facebook-f"></i
+           ></a>
+           <a class="btn btn-outline-light btn-social" href="https://www.youtube.com/"
+             ><i class="fab fa-youtube"></i
+           ></a>
+           <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/"
+             ><i class="fab fa-linkedin-in"></i
+           ></a>
+         </div>
+       </div>
+       <div class="col-lg-3 col-md-6">
+        <h5 class="text-light mb-4">Quick Links</h5>
+        <a class="btn btn-link" href="about.html">About Us</a>
+        <a class="btn btn-link" href="contact.html">Contact Us</a>
+        <a class="btn btn-link" href="service.html">Our Services</a>
+      </div>
+  
+       <div class="col-lg-3 col-md-6">
+         <h5 class="text-light mb-4">News letter</h5>
+         <p>Pakistan's National Park is a breathtaking haven of diverse wildlife and stunning landscapes, showcasing the country's rich biodiversity and natural beauty.</p>
+         <div class="position-relative mx-auto" style="max-width: 400px">
+           <input
+             class="form-control border-0 w-100 py-3 ps-4 pe-5"
+             type="text"
+             placeholder="Enter your email"
+           />
+           <button
+             type="button"
+             class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
+           >
+             SignUp
+           </button>
+         </div>
+       </div>
+     </div>
+   </div>
+   <div class="container">
+     <div class="copyright">
+       <div class="row">
+         <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+           &copy; <a class="border-bottom" href="#">National Parks</a>, All
+           Right Reserved.
+         </div>
+         <div class="col-md-6 text-center text-md-end">
+          
+           
+        
+         </div>
+       </div>
+     </div>
+   </div>
+ </div>
+ <!-- Footer End -->
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

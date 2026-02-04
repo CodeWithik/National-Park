@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <title>National Parks</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="" name="keywords" />
+    <meta content="" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/icon/icon-10.png" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Quicksand:wght@600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+    <style>
+        .container.overlay {
+            z-index: 1;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: black;
+        }
+
+        .content {
+            padding: 60px;
+            padding-top: 30px;
+            padding-bottom: 60px;
+            margin: auto;
+            text-align: justify;
+        }
+
+        /* Ensure all cards have the same height */
+        .card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        /* Make sure the content inside the card is distributed evenly */
+        .card-body {
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        /* Optional: If you want to control image size */
+        .card-img-top {
+            height: 200px;
+            /* Adjust height as needed */
+            object-fit: cover;
+        }
+
+        /* Ensure all cards in the row are the same height */
+        .row {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+       
+        
+    </style>
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner"
+        class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+   <!-- Topbar Start -->
+   <div class="container-fluid bg-light p-0 wow fadeIn" data-wow-delay="0.1s">
+    <div class="row gx-0 d-none d-lg-flex">
+      <div class="col-lg-7 px-5 text-start">
+        <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+          <small class="fa fa-map-marker-alt text-primary me-2"></small>
+          <small>National Parks</small>
+        </div>
+        <div class="h-100 d-inline-flex align-items-center py-3">
+          <small class="far fa-clock text-primary me-2"></small>
+          <small>Mon - Sat / 09:00 AM - 11:00 PM</small>
+        </div>
+      </div>
+      <div class="col-lg-5 px-5 text-end">
+        <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+          <small class="fa fa-phone-alt text-primary me-2"></small>
+          <small>+92 384 7478784</small>
+        </div>
+        <div class="h-100 d-inline-flex align-items-center">
+          <a class="btn btn-sm-square bg-white text-primary me-1" href="https://www.facebook.com"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+          <a class="btn btn-sm-square bg-white text-primary me-1" href="https://www.x.com"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a class="btn btn-sm-square bg-white text-primary me-1" href="https://www.linkedin.com"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a class="btn btn-sm-square bg-white text-primary me-0" href="https://www.instagram.com"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top py-lg-0 px-4 px-lg-5 wow fadeIn"
+        data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand p-0">
+            <img class="img-fluid me-3" src="img/icon/icon-10.png" alt="Icon" />
+            <h1 class="m-0 text-primary">NATIONAL PARKS</h1>
+        </a>
+        <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse py-4 py-lg-0" id="navbarCollapse">
+            <div class="navbar-nav ms-auto">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="service.html" class="nav-item nav-link">Services</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
+                    <div class="dropdown-menu rounded-0 rounded-bottom m-0">
+                        <a href="parks.html" class="dropdown-item">Our National Parks</a>
+                        <a href="membership.html" class="dropdown-item">Membership</a>
+                        <a href="visiting.html" class="dropdown-item">Visiting Hours</a>
+                        <a href="testimonial.html" class="dropdown-item">Testimonial</a>
+                        <a href="404.html" class="dropdown-item">404 Page</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+            <a href="booknow.html" class="btn btn-primary">Buy Ticket<i class="fa fa-arrow-right ms-3"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+    <!-- Parks Cards Section Start -->
+    <div class="container-xxl py-5">
+        <div class="container abc">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s"
+                style="max-width: 100%; background-image: url('img/book\ \ \(1\).png'); background-size: cover; background-position: center center; padding: 50px 0; position: relative; height: 200px;">
+
+                <!-- Overlay -->
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;">
+                </div>
+
+                <!-- Content -->
+                <div style="position: relative; padding: 20px;">
+                    <h1 class="text-dark abc"></h1>
+
+
+
+                </div>
+
+            </div>
+
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="card hingol-card" style="width: 100%; max-width: 480px; ;"> <!-- Added inline style for width -->
+                        <img src="img/hingolpark.png" class="card-img-top" alt="Lion">
+                        <div class="card-body">
+                            <h5><strong>HINGOL NATIONAL PARK</strong></h5>
+                            <ul>
+                                <li><strong>Entry Ticket:</strong> PKR 100 – 150 per person</li>
+                                <li><strong>Vehicle Parking Charges:</strong>
+                                    <ul>
+                                        <li>Motorbike: PKR 50</li>
+                                        <li>Jeep: PKR 100</li>
+                                    </ul>
+                                </li>
+                                <li><strong>Camping Fees:</strong> PKR 200 – 500</li>
+                            </ul>
+                            <button style="margin: 5px 0 0 0;" class="btn btn-primary">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/kirtharpark.jpg" class="card-img-top" alt="Giraffe">
+                        <div class="card-body">
+                            <h5 class="card-title">CENTRAL KARAKORAM NATIONAL PARK</h5>
+                            <li><strong>Foreign Expeditions (Peaks above 6,500  meters)</strong>
+                                <ul>
+                                    <li>Restricted Zones: ~PKR 57,000 per person per peak</li>
+                                    <li>Open Zones: ~PKR 29,000 per person per peak</li>
+                                </ul>
+                            </li>
+                            <button class=" btn btn-primary">Buy Now</button>
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/danzoopark.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5><strong>DANZOO NATIONAL PARK</strong></h5>
+                            <ul>
+                                <li><strong>Adults:</strong> PKR 1,000 per person</li>
+                                <li><strong>Children (ages 2-12):</strong> PKR 500 per child</li>
+                                <li><strong>Infants (below 2 years):</strong> Free of charge</li>
+                                <li><strong>Boat Ride:</strong> PKR 300 per person</li>
+                                <li><strong>Timings:</strong> 09:00 AM to 11:00 PM (Ticket desk closes at 10:00 PM)</li>
+                            </ul>
+
+                            <button class=" btn btn-primary">Buy Now</button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/chinjipark.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5 class="card-title">CHINJI NATIONAL PARK</h5>
+                            <p><strong><i>As of now, specific information regarding entry fees, vehicle parking charges,
+                                        or camping fees for Chitral National Park is not readily available from
+                                        official sources.</i></strong></p>
+                                        <button class=" btn btn-primary">Buy Now</button>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/kirtharpark.jpg" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5 class="card-title">KIRTHAR NATIONAL PARK</h5>
+                            <p><strong><i>As of now, specific information regarding entry fees, vehicle parking charges,
+                                        or camping fees for Kirthar National Park is not readily available from
+                                        official sources.</i></strong></p>
+
+                                        <button class=" btn btn-primary">Buy Now</button>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="card">
+                        <img src="img/ayubpark.png" class="card-img-top" alt="Elephant">
+                        <div class="card-body">
+                            <h5><strong>AYUB NATIONAL PARK</strong></h5>
+                            <ul>
+                                <li><strong>Local Visitors:</strong> PKR 50 per person</li>
+                                <li><strong>Foreign Visitors:</strong> PKR 250 per person</li>
+                            </ul>
+
+
+                            <button class=" btn btn-primary">Buy Now</button>
+
+                        </div>
+                    </div>
+                </div>
+           
+            </div>
+        </div>
+    </div>
+    <!-- Parks Cards Section End -->
+<!-- Footer Start -->
+<div
+class="container-fluid footer bg-dark text-light footer mt-5 pt-5 wow fadeIn"
+data-wow-delay="0.1s"
+>
+<div class="container py-5">
+  <div class="row g-5">
+    <div class="col-lg-3 col-md-6">
+      <h5 class="text-light mb-4">Address</h5>
+      <p class="mb-2">
+        <i class="fa fa-map-marker-alt me-3"></i>National Parks
+      </p>
+      <p class="mb-2">
+        <i class="fa fa-phone-alt me-3"></i>+92 384 7478784
+      </p>
+      <p class="mb-2">
+        <i class="fa fa-envelope me-3"></i>National_Parks@gmail.com
+      </p>
+      <div class="d-flex pt-2">
+        <a class="btn btn-outline-light btn-social" href="https://x.com/?lang=en"
+          ><i class="fab fa-twitter"></i
+        ></a>
+        <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/"
+          ><i class="fab fa-facebook-f"></i
+        ></a>
+        <a class="btn btn-outline-light btn-social" href="https://www.youtube.com/"
+          ><i class="fab fa-youtube"></i
+        ></a>
+        <a class="btn btn-outline-light btn-social" href="https://www.linkedin.com/"
+          ><i class="fab fa-linkedin-in"></i
+        ></a>
+      </div>
+    </div>
+    <div class="col-lg-3 col-md-6">
+      <h5 class="text-light mb-4">Quick Links</h5>
+      <a class="btn btn-link" href="about.html">About Us</a>
+      <a class="btn btn-link" href="contact.html">Contact Us</a>
+      <a class="btn btn-link" href="service.html">Our Services</a>
+    </div>
+
+    <div class="col-lg-3 col-md-6">
+      <h5 class="text-light mb-4">News letter</h5>
+      <p>Pakistan's National Park is a breathtaking haven of diverse wildlife and stunning landscapes, showcasing the country's rich biodiversity and natural beauty.</p>
+      <div class="position-relative mx-auto" style="max-width: 400px">
+        <input
+          class="form-control border-0 w-100 py-3 ps-4 pe-5"
+          type="text"
+          placeholder="Enter your email"
+        />
+        <button
+          type="button"
+          class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2"
+        >
+          SignUp
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container">
+  <div class="copyright">
+    <div class="row">
+      <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+        &copy; <a class="border-bottom" href="#">National Parks</a>, All
+        Right Reserved.
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+       
+        
+     
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<!-- Footer End -->
+    
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
